@@ -1,7 +1,6 @@
 ## Les Tokens stables
 
-_La stabilité de la valeur est indispensable à la monnaie en tant qu&#39;unité de compte. Les tokens stables constituent une réserve de valeur, un moyen d&#39;échange et une unité de compte ayant une valeur stable par rapport à une autre monnaie ou un autre actif. Ils pourraient résoudre un obstacle majeur à l&#39;utilisation généralisée des tokens comme moyen d&#39;échange.
- ~_
+> La stabilité de la valeur est indispensable à la monnaie en tant qu&#39;unité de compte. Les tokens stables constituent une réserve de valeur, un moyen d&#39;échange et une unité de compte ayant une valeur stable par rapport à une autre monnaie ou un autre actif. Ils pourraient résoudre un obstacle majeur à l&#39;utilisation généralisée des tokens comme moyen d&#39;échange.
 
 Avertissement : quelques exemples de tokens stables mentionnés ci-dessous, comme &quot;Tether&quot; et &quot;DAI&quot;, sont sujets à des modifications fréquentes et aux péripéties de l&#39;actualité. Certains détails mentionnés ici pourraient donc être dépassés au moment de la lecture du livre. Le contenu de ce chapitre est structuré de manière à donner une vue d&#39;ensemble des enjeux de la conception de tokens stables, sans préjuger des évolutions à venir de chaque token.
 
@@ -103,25 +102,26 @@ Si elles aboutissent, les solutions de tokens stables permettront aux tokens de 
 
 ### Résumé du chapitre
 
-_~
- La stabilité de la valeur est l&#39;une des fonctions cardinales de la monnaie utilisée comme unité de compte. Le but des tokens stables est d&#39;offrir cette stabilité par rapport au prix d&#39;un autre actif
- ~
- Le protocole Bitcoin a introduit un protocole de consensus révolutionnaire, mais sa politique monétaire est volontairement rudimentaire et figée. Le protocole n&#39;offre donc pas de stabilité des prix
- ~
- La plupart des tokens actuels ne peuvent pas être utilisés pour servir de moyen de paiement au quotidien. Sans un moyen d&#39;échange stable, il n&#39;est pas possible de se fier au prix d&#39;un token lorsqu&#39;on interagit avec un smart contract. Ce problème a conduit à l&#39;émergence de tokens dits stables au cours des dernières années.
- ~
- Concevoir un protocole de consensus exige des années de recherche et développement. La même rigueur est nécessaire pour développer la politique monétaire d&#39;un token. On peut apprendre beaucoup de la macro-économie et des décennies d&#39;expérience en matière de politique monétaire des gouvernements et des banques centrales, à la fois en termes de bonnes pratiques et de ce qu&#39;il vaut mieux éviter.
- ~
- Les grandes catégories de tokens stables sont : (i) les tokens collatéralisés avec des actifs traditionnels; (ii) les tokens collatéralisés avec des crypto-actifs; (iii) les monnaies numériques de banque centrale, et (iv) les tokens stables algorithmiques.
- ~
- Les tokens stables sont indispensables à une token économie prospère ; sans stabilité, les smart contracts et les applications décentralisées demeureront un phénomène marginal car ils font encourir un risque très élevé aux parties contractantes.
- ~
- Les entreprises n&#39;accepteront pas des paiements en tokens si leur valeur peut chuter massivement et très vite, ou s&#39;il n&#39;existe pas de moyen de compenser ce risque.
- ~
- Les tokens stables ne sont pas la seule solution possible au problème de volatilité des prix. Des instruments de couverture financière comme les assurances et les produits dérivés peuvent être utilisés comme alternatives ou compléments aux tokens stables.
- ~_
+> La stabilité de la valeur est l&#39;une des fonctions cardinales de la monnaie utilisée comme unité de compte. Le but des tokens stables est d&#39;offrir cette stabilité par rapport au prix d&#39;un autre actif
 
-#### Références et lectures complémentaires
+> Le protocole Bitcoin a introduit un protocole de consensus révolutionnaire, mais sa politique monétaire est volontairement rudimentaire et figée. Le protocole n&#39;offre donc pas de stabilité des prix
+
+> La plupart des tokens actuels ne peuvent pas être utilisés pour servir de moyen de paiement au quotidien. Sans un moyen d&#39;échange stable, il n&#39;est pas possible de se fier au prix d&#39;un token lorsqu&#39;on interagit avec un smart contract. Ce problème a conduit à l&#39;émergence de tokens dits stables au cours des dernières années.
+
+> Concevoir un protocole de consensus exige des années de recherche et développement. La même rigueur est nécessaire pour développer la politique monétaire d&#39;un token. On peut apprendre beaucoup de la macro-économie et des décennies d&#39;expérience en matière de politique monétaire des gouvernements et des banques centrales, à la fois en termes de bonnes pratiques et de ce qu&#39;il vaut mieux éviter.
+
+> Les grandes catégories de tokens stables sont : (i) les tokens collatéralisés avec des actifs traditionnels; (ii) les tokens collatéralisés avec des crypto-actifs; (iii) les monnaies numériques de banque centrale, et (iv) les tokens stables algorithmiques.
+
+> Les tokens stables sont indispensables à une token économie prospère ; sans stabilité, les smart contracts et les applications décentralisées demeureront un phénomène marginal car ils font encourir un risque très élevé aux parties contractantes.
+
+> Les entreprises n&#39;accepteront pas des paiements en tokens si leur valeur peut chuter massivement et très vite, ou s&#39;il n&#39;existe pas de moyen de compenser ce risque.
+
+> Les tokens stables ne sont pas la seule solution possible au problème de volatilité des prix. Des instruments de couverture financière comme les assurances et les produits dérivés peuvent être utilisés comme alternatives ou compléments aux tokens stables.
+
+
+***
+
+### Références et lectures complémentaires
 
 _\* Bech, M; Garratt, R.: &quot;Central bank cryptocurrencies&quot;, BIS Quarterly Review, September, pp 55–70, 2017_
 

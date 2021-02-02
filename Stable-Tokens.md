@@ -1,4 +1,4 @@
-## Les Tokens stables
+## Les tokens stables
 
 > La stabilité de la valeur est indispensable à la monnaie en tant qu&#39;unité de compte. Les tokens stables constituent une réserve de valeur, un moyen d&#39;échange et une unité de compte ayant une valeur stable par rapport à une autre monnaie ou un autre actif. Ils pourraient résoudre un obstacle majeur à l&#39;utilisation généralisée des tokens comme moyen d&#39;échange.
 

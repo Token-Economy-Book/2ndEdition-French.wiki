@@ -1,5 +1,3 @@
-## Les tokens stables
-
 > La stabilité de la valeur est indispensable à la monnaie en tant qu&#39;unité de compte. Les tokens stables constituent une réserve de valeur, un moyen d&#39;échange et une unité de compte ayant une valeur stable par rapport à une autre monnaie ou un autre actif. Ils pourraient résoudre un obstacle majeur à l&#39;utilisation généralisée des tokens comme moyen d&#39;échange.
 
 Avertissement : quelques exemples de tokens stables mentionnés ci-dessous, comme &quot;Tether&quot; et &quot;DAI&quot;, sont sujets à des modifications fréquentes et aux péripéties de l&#39;actualité. Certains détails mentionnés ici pourraient donc être dépassés au moment de la lecture du livre. Le contenu de ce chapitre est structuré de manière à donner une vue d&#39;ensemble des enjeux de la conception de tokens stables, sans préjuger des évolutions à venir de chaque token.
